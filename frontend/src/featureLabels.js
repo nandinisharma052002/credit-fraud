@@ -1,0 +1,33 @@
+const featureLabels = {
+  V1:  "Transaction velocity",
+  V2:  "Merchant pattern",
+  V3:  "Spending behaviour",
+  V4:  "Amount consistency",
+  V5:  "Device fingerprint",
+  V6:  "Network pattern",
+  V7:  "Time pattern",
+  V8:  "Category match",
+  V9:  "Frequency score",
+  V10: "Channel behaviour",
+  V11: "Time of day pattern",
+  V12: "Merchant trust score",
+  V13: "Session behaviour",
+  V14: "Location anomaly",
+  V15: "Billing match",
+  V16: "Card usage pattern",
+  V17: "Transaction sequence",
+  V18: "Auth pattern",
+  V19: "Decline history",
+  V20: "Card age factor",
+  V21: "Spend category",
+  V22: "Geo velocity",
+  V23: "Device trust",
+  V24: "Network trust",
+  V25: "Merchant history",
+  V26: "Chargeback risk",
+  V27: "Account age",
+  V28: "Recent activity",
+  Amount: "Transaction amount"
+}
+
+export default featureLabels

@@ -1,0 +1,23 @@
+# Python
+backend/fraud-env/
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+*.pyo
+
+# Data and models — too large for GitHub
+backend/data/
+backend/models/
+*.csv
+*.zip
+*.pkl
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
